@@ -5,10 +5,10 @@
 Summary:	Normalized Attack Detection System
 Name:		nads
 Version:	0.3
-Release:	7
+Release:	8
 License:	GPLv2+
 Group:		System/Servers
-Url:		https://www.scaramanga.co.uk
+Url:		https://www.scaramanga.co.uk/
 Source0:	%{name}-%{version}.tar.bz2
 BuildRequires:	autoconf
 BuildRequires:	automake
